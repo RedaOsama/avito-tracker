@@ -3,7 +3,7 @@
   "paused": false,
   "imap": {
     "uidvalidity": 1,
-    "last_uid": 45295
+    "last_uid": 45298
   },
   "seen_ads": [
     "8503704966",
@@ -268,7 +268,8 @@
     "8522161152",
     "8372616609",
     "8422841375",
-    "8478343663"
+    "8478343663",
+    "8555729110"
   ],
   "rules": [
     {
@@ -426,8 +427,8 @@
   ],
   "next_rule_id": 17,
   "stats": {
-    "forwarded": 17,
-    "last_forward_at": "2026-11-27T17:45:21+00:00"
+    "forwarded": 18,
+    "last_forward_at": "2026-11-29T19:25:13+00:00"
   },
   "last_error": null
 }
