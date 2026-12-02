@@ -450,5 +450,5 @@
     "forwarded": 18,
     "last_forward_at": "2026-11-29T19:25:13+00:00"
   },
-  "last_error": "Network problem while reading your mailbox; will retry next run."
+  "last_error": null
 }
