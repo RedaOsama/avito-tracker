@@ -3,7 +3,7 @@
   "paused": false,
   "imap": {
     "uidvalidity": 1,
-    "last_uid": 45473
+    "last_uid": 45477
   },
   "seen_ads": [
     "8503704966",
@@ -346,7 +346,8 @@
     "8345072858",
     "8501098222",
     "8459170661",
-    "2290060675"
+    "2290060675",
+    "8559411649"
   ],
   "rules": [
     {
@@ -507,5 +508,5 @@
     "forwarded": 18,
     "last_forward_at": "2026-11-29T19:25:13+00:00"
   },
-  "last_error": "Network problem while reading your mailbox; will retry next run."
+  "last_error": null
 }
